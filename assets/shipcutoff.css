@@ -1,0 +1,71 @@
+.moje-sc-box {
+	--moje-sc-accent: #12b76a;
+	display: flex;
+	align-items: flex-start;
+	gap: 12px;
+	margin: 16px 0;
+	padding: 14px 16px;
+	background: #f8fafc;
+	border: 1px solid #e2e8f0;
+	border-radius: 10px;
+	color: #0f172a;
+	font-size: 14px;
+	line-height: 1.45;
+	box-sizing: border-box;
+}
+
+.moje-sc-icon {
+	width: 36px;
+	height: 36px;
+	border-radius: 9px;
+	background: color-mix(in srgb, var(--moje-sc-accent) 13%, #ffffff);
+	color: var(--moje-sc-accent);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+}
+
+.moje-sc-body {
+	flex: 1;
+	min-width: 0;
+}
+
+.moje-sc-headline {
+	font-size: 14px;
+	font-weight: 500;
+	color: #0f172a;
+}
+
+.moje-sc-countdown {
+	color: var(--moje-sc-accent);
+	font-weight: 700;
+	font-variant-numeric: tabular-nums;
+}
+
+.moje-sc-dispatch-day {
+	font-weight: 700;
+	color: #0f172a;
+}
+
+.moje-sc-sub {
+	display: flex;
+	align-items: center;
+	gap: 7px;
+	margin-top: 4px;
+	font-size: 13px;
+	color: #475569;
+}
+
+.moje-sc-dot {
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	background: var(--moje-sc-accent);
+	flex-shrink: 0;
+}
+
+.moje-sc-delivery-range {
+	color: #0f172a;
+	font-weight: 700;
+}
